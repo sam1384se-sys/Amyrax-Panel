@@ -1,5 +1,19 @@
 <div align="center">
 
+# SAMAN DESIGNER
+
+<img src="assets/muse.webp" alt="Muse" width="96" style="border-radius:50%">
+
+**with Muse** · میوز، همراه سامان
+
+<p dir="rtl">نسخهٔ شخصی‌سازی‌شدهٔ سامان از پنل Amyrax؛ ساختار استقرار، مسیرها و مکانیزم به‌روزرسانی بدون تغییر مانده‌اند. اعتبار و لینک‌های پروژهٔ اصلی در ادامه حفظ شده‌اند.</p>
+
+</div>
+
+---
+
+<div align="center">
+
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/media/hero.png">
   <img src="docs/media/hero.gif" alt="Amyrax Panel — مدیریت کاربران، اتصال‌های چندپروتکلی و اشتراک هوشمند" width="100%">

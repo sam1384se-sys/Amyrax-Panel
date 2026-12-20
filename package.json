@@ -1,7 +1,7 @@
 {
   "name": "amyrax-panel",
   "version": "1.12.1",
-  "description": "Amyrax Panel - multi-protocol proxy and web panel | https://t.me/AmyraxVPN",
+  "description": "SAMAN DESIGNER (with Muse) - multi-protocol proxy and web panel, based on Amyrax Panel | https://t.me/AmyraxVPN",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
@@ -17,7 +17,7 @@
   "engines": {
     "node": ">=18"
   },
-  "author": "Amyrax Panel",
+  "author": "SAMAN DESIGNER with Muse (based on Amyrax Panel)",
   "license": "MIT",
   "homepage": "https://t.me/AmyraxVPN"
 }
